@@ -1,6 +1,6 @@
 
 @echo off
-color 0A
+
 title Activation Tool
 cls
 
